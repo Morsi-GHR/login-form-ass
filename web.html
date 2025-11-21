@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Login Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url('./uploads/wallpaperflare.com_wallpaper.jpg'); /* Natural mountain background from Unsplash */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+        .form-container {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 60px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            text-align: center;
+        }
+        input[type="text"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .checkbox-container {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+        }
+        .checkbox-container input {
+            margin-right: 10px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4c53af;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        .logos {
+            margin-top: 20px;
+        }
+        .logos a {
+            display: inline-block;
+            margin: 0 10px;
+            text-decoration: none;
+            font-size: 24px;
+        }
+        .facebook {
+            color: #1877F2; /* Facebook blue */
+        }
+        .linkedin {
+            color: #4e829e; /* LinkedIn blue */
+        }
+        .twitter {
+            color: #000507; /* Twitter black */
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Login</h2>
+        <form>
+            <input type="text" placeholder="Username" required>
+            <input type="password" placeholder="Enter your password" required>
+            <div class="checkbox-container">
+                <input type="checkbox" id="remember">
+                <label for="remember">Remember your password</label>
+            </div>
+            <button type="submit">Login</button>
+        </form>
+        <div class="logos">
+            <a href="#" class="facebook">f</a> <!-- Simple text icon for Facebook -->
+            <a href="#" class="linkedin">in</a> <!-- Simple text icon for LinkedIn -->
+            <a href="#" class="twitter">t</a> <!-- Simple text icon for Twitter -->
+        </div>
+    </div>
+</body>
+</html>
